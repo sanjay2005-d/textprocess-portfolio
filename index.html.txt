@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Voice Resume Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Voice Resume Builder</h1>
+  <button onclick="startListening()">🎤 Start Speaking</button>
+  <textarea id="textOutput" placeholder="Your resume content will appear here..."></textarea>
+
+  <script src="script.js"></script>
+</body>
+</html>
